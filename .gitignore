@@ -1,0 +1,8 @@
+.DS_Store
+
+# Локальные настройки и результаты сборки Xcode
+xcuserdata/
+*.xcuserstate
+/DerivedData/
+/build/
+/dist/
