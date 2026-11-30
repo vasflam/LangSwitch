@@ -36,7 +36,10 @@ final class InputSourceManager {
             return false
         }
         
-        return TISSelectInputSource(source) == noErr
+        let enableStatus = TISEnableInputSource(source)
+        let selectStatus = TISSelectInputSource(source)
+
+        return selectStatus == noErr
     }
     
     private func sources() -> [TISInputSource] {

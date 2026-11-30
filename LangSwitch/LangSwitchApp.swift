@@ -11,6 +11,10 @@ import SwiftUI
                 ? "keyboard"
                 : "keyboard.badge.ellipsis"
         ) {
+            Text("LangSwitch \(AppInfo.version)")
+            
+            Divider()
+            
             if !controller.hasPermission {
                 Text("Permission required")
             } else if !controller.monitoringEnabled {
@@ -22,8 +26,6 @@ import SwiftUI
             } else {
                 Text("Waiting for monitoring")
             }
-
-            Divider()
             
             if !controller.hasPermission {
                 Button("Grant Permission") {
@@ -50,6 +52,8 @@ import SwiftUI
             Divider()
             
             SettingsButton()
+            
+            Divider()
             
             Button("Quit LangSwitch") {
                 controller.shutdown()
